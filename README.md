@@ -10,6 +10,7 @@ To answer the question, “How many log sources are available?”, The investiga
 Question 2: What is the IDS software used to monitor the network?
 This became easy as it is already mentioned on the challenge details, further this can be verified by checking the log sources in the QRadar interface
 So, the answer is Suricata, which was mentioned in the challenge details and can be verified by checking the log sources in QRadar.
+
 Question 3: What is the domain name used in the network?
 The investigation navigated to the Log Activity section and filtered the results by Event ID 4624, which logs successful attempts at logging on to a local computer and provides information about the account name, account domain, and host name used in the network.
 Upon analyzing the log events, The investigation found that the domain name used in the network is “hackdefend.local”. The investigation saw that the value displayed was “hackdefend.local”. Additionally, in the same log events, The investigation saw that the host name used in the network was “HD-FIN-03.hackdefend.local”.
